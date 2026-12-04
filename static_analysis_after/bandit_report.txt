@@ -1,10 +1,10 @@
-Run started:2026-10-29 03:30:30.398867+00:00
+Run started:2026-12-04 13:34:34.531316+00:00
 
 Test results:
 	No issues identified.
 
 Code scanned:
-	Total lines of code: 0
+	Total lines of code: 74
 	Total lines skipped (#nosec): 0
 	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
 
@@ -19,6 +19,4 @@ Run metrics:
 		Low: 0
 		Medium: 0
 		High: 0
-Files skipped (2):
-	./5”/energy_system.py (No such file or directory)
-	./Documents/PES/SEM5/SW/“Lab (No such file or directory)
+Files skipped (0):
